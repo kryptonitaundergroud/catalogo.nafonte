@@ -192,14 +192,14 @@ section.sec{margin-top:30px;scroll-margin-top:calc(var(--barH) + 8px)}
 /* ---------- card = ficha de impressão ---------- */
 .card{position:relative;overflow:hidden;background:var(--paper2);border:1.5px solid var(--ink);box-shadow:var(--hard);transition:transform var(--t2) ease,box-shadow var(--t2) ease}
 .card::before{content:'';position:absolute;top:0;left:0;right:0;height:7px;z-index:6;background:repeating-linear-gradient(90deg,var(--catc,var(--green)) 0 5px,rgba(251,248,238,.9) 5px 10px)}
-.card[data-cat="lsd"]{--catc:#0E6B3D}
-.card[data-cat="ice"]{--catc:#2F6E9E}
-.card[data-cat="md"]{--catc:#8A5A2B}
-.card[data-cat="balas"],.card[data-cat="gring"]{--catc:#C43D24}
-.card[data-cat="flor"]{--catc:#5B8C3E}
-.card[data-cat="dry"]{--catc:#A87B22}
-.card[data-cat="gota"]{--catc:#6D4A9E}
-.card[data-cat="pods"]{--catc:#2E7D6B}
+.card[data-cat="lsd"]{--catc:#4BE79A}
+.card[data-cat="ice"]{--catc:#62A0D0}
+.card[data-cat="md"]{--catc:#CF9863}
+.card[data-cat="balas"],.card[data-cat="gring"]{--catc:#DF6953}
+.card[data-cat="flor"]{--catc:#8FC072}
+.card[data-cat="dry"]{--catc:#DDAF55}
+.card[data-cat="gota"]{--catc:#9374BE}
+.card[data-cat="pods"]{--catc:#6AC8B3}
 .card.esg .media img,.card.esg .media video{filter:grayscale(.92) contrast(.92)}
 .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--frame);border-bottom:1.5px solid var(--ink);cursor:zoom-in}
 .media::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(23,19,9,.26),transparent 20%,transparent 72%,rgba(23,19,9,.34))}
@@ -213,9 +213,9 @@ section.sec{margin-top:30px;scroll-margin-top:calc(var(--barH) + 8px)}
 .flame::before{content:'\1F525'}
 .pb{position:absolute;top:8px;left:8px;z-index:5;padding:4px 8px;background:var(--stamp);border:1.5px solid var(--ink);color:var(--paper2);font:700 8px var(--f-mono);letter-spacing:.16em;box-shadow:2px 2px 0 rgba(28,23,16,.20)}
 .pb.b-lsd_heron,.pb.b-lsd_joygdf,.pb.b-flor_4,.pb.b-flor_5,.pb.b-dry_2{background:var(--green);border-color:var(--green2)}
-.pb.b-balas_5{background:var(--gold);border-color:#7A5813}
+.pb.b-balas_5{background:var(--gold);border-color:#DD9F22}
 .pb.b-flor_2{background:var(--ink);border-color:var(--ink)}
-.pb.b-lsd_acid500{background:var(--stamp);border-color:#8E2A16}
+.pb.b-lsd_acid500{background:var(--stamp);border-color:#DD4122}
 .sku{position:absolute;left:8px;bottom:8px;z-index:4;padding:3px 8px;background:rgba(251,248,238,.92);border:1.5px solid var(--ink);color:var(--ink);font:700 8.5px var(--f-mono);letter-spacing:.1em}
 .gcnt{position:absolute;right:8px;bottom:8px;z-index:4;padding:3px 8px;background:rgba(23,19,9,.86);border:1px solid var(--lineD2);color:var(--paper2);font:700 8.5px var(--f-mono)}
 .gdots{position:absolute;left:50%;bottom:11px;transform:translateX(-50%);z-index:4;display:flex;gap:4px}
@@ -2179,5 +2179,83 @@ if(nav){Array.prototype.forEach.call(nav.querySelectorAll('button[data-nav]'),fu
 }catch(e){}})();
 </script>
 <script>/* nf-v42 */document.documentElement.classList.add("jsrv");(function(){var g=document.getElementById("gate");if(!g)return;var s=document.createElement("div");s.id="stars";g.insertBefore(s,g.firstChild);for(var i=0;i<42;i++){var sp=document.createElement("span");var sz=Math.random()<.75?1:2;sp.style.cssText="left:"+ (Math.random()*100).toFixed(2)+"%;top:"+(Math.random()*54).toFixed(2)+"%;width:"+sz+"px;height:"+sz+"px;animation-delay:-"+(Math.random()*2.8).toFixed(2)+"s";s.appendChild(sp)}})();(function(){var hs=document.querySelectorAll(".sec h2");for(var i=0;i<hs.length;i++){var sp=document.createElement("span");sp.className="sector";sp.textContent="SETOR 0"+(i+1);hs[i].insertBefore(sp,hs[i].firstChild)}})();(function(){var cs=document.querySelectorAll(".card");if(!("IntersectionObserver" in window)){for(var i=0;i<cs.length;i++)cs[i].classList.add("rv-in");return}var io=new IntersectionObserver(function(es){for(var j=0;j<es.length;j++){if(es[j].isIntersecting){var c=es[j].target;c.classList.add("rv-in");setTimeout(function(){c.style.transitionDelay="0ms"},750);io.unobserve(c)}}},{threshold:.06,rootMargin:"0px 0px -5%"});for(var k=0;k<cs.length;k++){cs[k].style.transitionDelay=((k%4)*70)+"ms";io.observe(cs[k])}})();</script>
+
+<style id="nf-cine">
+/* ===== NA FONTE - CAMADA DE CINEMA (v-d1) =====
+   A familia "papel" e a familia "moldura" trocam de lugar:
+   o fundo vira a treva que ja era usada nas midias e no gate,
+   e o texto vira o papel que ja era usado dentro delas.
+   Verde, carimbo e dourado so clareiam o bastante pra falar
+   sobre escuro - as tres cores da marca continuam as mesmas. */
+:root{
+  --paper:#100D07; --paper2:#1A150C; --paper3:#241D10; --paper4:#332B16;
+  --ink:#F2EDDF; --ink2:#C6BC9F; --ink3:#8B8268;
+  --frame:#0A0805; --frame2:#15110A; --frame3:#241D10;
+  --line:rgba(242,237,223,.13); --line2:rgba(242,237,223,.24);
+  --lineD:rgba(242,237,223,.20); --lineD2:rgba(242,237,223,.38);
+  --hard:6px 6px 0 rgba(0,0,0,.50); --hard2:3px 3px 0 rgba(0,0,0,.55);
+  --green:#4FBF85; --green2:#0B4A2C; --greenL:#7FE0A8; --greenW:rgba(79,191,133,.14);
+  --stamp:#E2603C; --stampW:rgba(226,96,60,.14);
+  --gold:#D9A63C;  --goldW:rgba(217,166,60,.15);
+}
+html{background:#0A0805}
+body{background:transparent;color:var(--ink)}
+
+/* orbes + grao + vinheta num elemento so: zero filtro, zero custo de frame */
+#nfbg{position:fixed;inset:-12vmax;z-index:-4;pointer-events:none;
+  background:
+    radial-gradient(36vmax 36vmax at 14% 6%,  rgba(217,166,60,.17), transparent 62%),
+    radial-gradient(34vmax 34vmax at 88% 18%, rgba(79,191,133,.19), transparent 60%),
+    radial-gradient(46vmax 46vmax at 50% 104%,rgba(226,96,60,.17),  transparent 64%);
+  animation:nfbg-drift 27s ease-in-out infinite alternate}
+@keyframes nfbg-drift{0%{background-position:0 0,0 0,0 0}100%{background-position:3.5vmax 2.5vmax,-3vmax 3vmax,2.5vmax -2vmax}}
+#nfbg::before{content:'';position:absolute;inset:0;opacity:.055;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:nfbg-grain .9s steps(3,end) infinite}
+@keyframes nfbg-grain{0%{transform:translate(0,0)}33%{transform:translate(-2%,1%)}66%{transform:translate(1%,-2%)}100%{transform:translate(0,0)}}
+
+/* o que estava desenhado pra papel claro */
+.vin{background:radial-gradient(125% 92% at 50% 38%,transparent 58%,rgba(0,0,0,.62) 100%)}
+.tier:nth-child(even){background:rgba(242,237,223,.035)}
+.ticker span{color:var(--ink)}
+.horz{border-top-color:rgba(242,237,223,.10)}
+.amb .moon{border-color:rgba(217,166,60,.30);
+  background:radial-gradient(circle at 36% 34%,rgba(217,166,60,.34),transparent 68%);
+  box-shadow:0 0 46px rgba(217,166,60,.22)}
+.amb .moon i{background:rgba(10,8,5,.55)}
+.fog{opacity:.6}
+.sun{opacity:.52}
+.palms{opacity:.15}
+.ctb{border-color:var(--line2);color:var(--ink2)}
+.ctb:hover,.ctb:active{border-color:var(--gold);color:var(--gold);background:var(--goldW)}
+.tabs{background:rgba(16,13,7,.82);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px)}
+
+/* midia: menos cinza, gradiente mais fundo */
+.media img,.card.esg .media video{filter:grayscale(.78) contrast(1.03)}
+.media::after{background:linear-gradient(180deg,rgba(10,8,5,.44),transparent 22%,transparent 70%,rgba(10,8,5,.58))}
+.card{box-shadow:var(--hard),0 10px 30px rgba(0,0,0,.34)}
+.card:hover{box-shadow:var(--hard),0 20px 48px rgba(0,0,0,.62)}
+
+@media (prefers-reduced-motion:no-preference){
+  .card .media img,.card .media video{transition:transform .9s cubic-bezier(.2,.7,.3,1),filter var(--t2) ease}
+  .card:hover .media img,.card:hover .media video,.card:focus-within .media img{transform:scale(1.09)}
+  .card::after{content:'';position:absolute;inset:0;z-index:7;pointer-events:none;opacity:0;
+    background:linear-gradient(105deg,transparent 34%,rgba(255,255,255,.13) 47%,rgba(217,166,60,.20) 52%,transparent 66%);
+    transform:translateX(-62%)}
+  .card:hover::after{animation:nf-sweep .95s ease}
+  @keyframes nf-sweep{0%{opacity:0;transform:translateX(-62%)}22%{opacity:1}100%{opacity:0;transform:translateX(62%)}}
+  .bp{animation:nf-cta 3.4s ease-in-out infinite}
+  @keyframes nf-cta{0%,100%{box-shadow:var(--hard2)}50%{box-shadow:var(--hard2),0 0 20px rgba(79,191,133,.45)}}
+  .card{transition:transform var(--t2) ease,box-shadow var(--t2) ease,opacity .5s ease}
+  .rv-in{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
+}
+</style>
+<script id="nf-cine-js">
+(function(){
+  if(document.getElementById('nfbg'))return;
+  var d=document.createElement('div');d.id='nfbg';d.setAttribute('aria-hidden','true');
+  document.body.insertBefore(d,document.body.firstChild);
+})();
+</script>
 </body>
 </html>
