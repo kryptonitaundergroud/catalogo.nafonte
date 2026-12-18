@@ -7,7 +7,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="theme-color" content="#F2EDDF">
-<meta name="nf-ver" content="48">
+<meta name="nf-ver" content="noite2">
 <title>NA FONTE — catálogo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
@@ -2180,77 +2180,189 @@ if(nav){Array.prototype.forEach.call(nav.querySelectorAll('button[data-nav]'),fu
 </script>
 <script>/* nf-v42 */document.documentElement.classList.add("jsrv");(function(){var g=document.getElementById("gate");if(!g)return;var s=document.createElement("div");s.id="stars";g.insertBefore(s,g.firstChild);for(var i=0;i<42;i++){var sp=document.createElement("span");var sz=Math.random()<.75?1:2;sp.style.cssText="left:"+ (Math.random()*100).toFixed(2)+"%;top:"+(Math.random()*54).toFixed(2)+"%;width:"+sz+"px;height:"+sz+"px;animation-delay:-"+(Math.random()*2.8).toFixed(2)+"s";s.appendChild(sp)}})();(function(){var hs=document.querySelectorAll(".sec h2");for(var i=0;i<hs.length;i++){var sp=document.createElement("span");sp.className="sector";sp.textContent="SETOR 0"+(i+1);hs[i].insertBefore(sp,hs[i].firstChild)}})();(function(){var cs=document.querySelectorAll(".card");if(!("IntersectionObserver" in window)){for(var i=0;i<cs.length;i++)cs[i].classList.add("rv-in");return}var io=new IntersectionObserver(function(es){for(var j=0;j<es.length;j++){if(es[j].isIntersecting){var c=es[j].target;c.classList.add("rv-in");setTimeout(function(){c.style.transitionDelay="0ms"},750);io.unobserve(c)}}},{threshold:.06,rootMargin:"0px 0px -5%"});for(var k=0;k<cs.length;k++){cs[k].style.transitionDelay=((k%4)*70)+"ms";io.observe(cs[k])}})();</script>
 
-<style id="nf-cine">
-/* ===== NA FONTE - CAMADA DE CINEMA (v-d1) =====
-   A familia "papel" e a familia "moldura" trocam de lugar:
-   o fundo vira a treva que ja era usada nas midias e no gate,
-   e o texto vira o papel que ja era usado dentro delas.
-   Verde, carimbo e dourado so clareiam o bastante pra falar
-   sobre escuro - as tres cores da marca continuam as mesmas. */
+<style id="nf-v2">
+/* ==================================================================
+   NA FONTE - REDESIGN "MERCADO A NOITE"
+   Famina de cor nova: verde-carvao + lampada ambar + jade + carombu.
+   Saindo do marrom-papel (que emperrava no escuro) e do cinza-total
+   nas fotos. Sombra dura vira sombra quente. Borda preta de 1.5px
+   vira fio quente de 1px. E a vitrine sai de 1 coluna pra ate 4.
+   ================================================================== */
 :root{
-  --paper:#100D07; --paper2:#1A150C; --paper3:#241D10; --paper4:#332B16;
-  --ink:#F2EDDF; --ink2:#C6BC9F; --ink3:#8B8268;
-  --frame:#0A0805; --frame2:#15110A; --frame3:#241D10;
-  --line:rgba(242,237,223,.13); --line2:rgba(242,237,223,.24);
-  --lineD:rgba(242,237,223,.20); --lineD2:rgba(242,237,223,.38);
-  --hard:6px 6px 0 rgba(0,0,0,.50); --hard2:3px 3px 0 rgba(0,0,0,.55);
-  --green:#4FBF85; --green2:#0B4A2C; --greenL:#7FE0A8; --greenW:rgba(79,191,133,.14);
-  --stamp:#E2603C; --stampW:rgba(226,96,60,.14);
-  --gold:#D9A63C;  --goldW:rgba(217,166,60,.15);
+  /* a treva do mercado */
+  --paper:#080B0A;  --paper2:#121817; --paper3:#1A2220; --paper4:#243029;
+  /* o que se le */
+  --ink:#F2EEE3;    --ink2:#B9B3A4;   --ink3:#7E8880;
+  /* moldura -> relevo */
+  --frame:#050807;  --frame2:#0E1413; --frame3:#1A2220;
+  /* lampana, jade, carimbo */
+  --gold:#F0B429;   --goldW:rgba(240,180,41,.14);
+  --green:#3DD68C;  --green2:#12855A; --greenL:#7BE9B4; --greenW:rgba(61,214,140,.13);
+  --stamp:#E8543A;  --stampW:rgba(232,84,58,.14);
+  --line:rgba(240,180,41,.14);  --line2:rgba(240,180,41,.26);
+  --lineD:rgba(242,238,227,.14);--lineD2:rgba(242,238,227,.30);
+  /* sombra dura -> sombra quente */
+  --hard:0 12px 34px rgba(0,0,0,.46); --hard2:0 3px 12px rgba(0,0,0,.40);
+  --r:12px;
 }
-html{background:#0A0805}
+html{background:#050807}
 body{background:transparent;color:var(--ink)}
 
-/* orbes + grao + vinheta num elemento so: zero filtro, zero custo de frame */
-#nfbg{position:fixed;inset:-12vmax;z-index:-4;pointer-events:none;
-  background:
-    radial-gradient(36vmax 36vmax at 14% 6%,  rgba(217,166,60,.17), transparent 62%),
-    radial-gradient(34vmax 34vmax at 88% 18%, rgba(79,191,133,.19), transparent 60%),
-    radial-gradient(46vmax 46vmax at 50% 104%,rgba(226,96,60,.17),  transparent 64%);
-  animation:nfbg-drift 27s ease-in-out infinite alternate}
-@keyframes nfbg-drift{0%{background-position:0 0,0 0,0 0}100%{background-position:3.5vmax 2.5vmax,-3vmax 3vmax,2.5vmax -2vmax}}
-#nfbg::before{content:'';position:absolute;inset:0;opacity:.055;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation:nfbg-grain .9s steps(3,end) infinite}
-@keyframes nfbg-grain{0%{transform:translate(0,0)}33%{transform:translate(-2%,1%)}66%{transform:translate(1%,-2%)}100%{transform:translate(0,0)}}
-
-/* o que estava desenhado pra papel claro */
-.vin{background:radial-gradient(125% 92% at 50% 38%,transparent 58%,rgba(0,0,0,.62) 100%)}
-.tier:nth-child(even){background:rgba(242,237,223,.035)}
+/* ---- ambiente: lampana ambar, jade no alto, brasa no chao ---- */
+#nfbg{background:
+    radial-gradient(34vmax 34vmax at 12% 4%,  rgba(240,180,41,.17), transparent 62%),
+    radial-gradient(36vmax 36vmax at 90% 20%, rgba(61,214,140,.15), transparent 60%),
+    radial-gradient(48vmax 48vmax at 50% 106%,rgba(232,84,58,.15),  transparent 64%)}
+.vin{background:radial-gradient(128% 94% at 50% 36%,transparent 56%,rgba(0,0,0,.70) 100%)}
+.sun{opacity:.62}
+.palms{opacity:.16;filter:grayscale(1) brightness(1.5)}
+.horz{border-top-color:rgba(240,180,41,.13)}
+.amb .moon{border-color:rgba(242,238,227,.22);
+  background:radial-gradient(circle at 36% 34%,rgba(242,238,227,.20),transparent 66%);
+  box-shadow:0 0 54px rgba(242,238,227,.14)}
+.amb .moon i{background:rgba(5,8,7,.5)}
+.tickerwrap{background:linear-gradient(90deg,#0E1413,#151C1A);border-block:1px solid rgba(240,180,41,.16)}
 .ticker span{color:var(--ink)}
-.horz{border-top-color:rgba(242,237,223,.10)}
-.amb .moon{border-color:rgba(217,166,60,.30);
-  background:radial-gradient(circle at 36% 34%,rgba(217,166,60,.34),transparent 68%);
-  box-shadow:0 0 46px rgba(217,166,60,.22)}
-.amb .moon i{background:rgba(10,8,5,.55)}
-.fog{opacity:.6}
-.sun{opacity:.52}
-.palms{opacity:.15}
-.ctb{border-color:var(--line2);color:var(--ink2)}
+.ticker b,.ticker em{color:var(--gold)}
+
+/* ---- masthead ---- */
+header{padding:34px 18px 0}
+.logo{color:var(--ink);text-shadow:0 0 42px rgba(240,180,41,.22)}
+.subl{border-top:1px solid rgba(240,180,41,.28);border-bottom:1px solid rgba(240,180,41,.10);color:var(--ink2)}
+.stmp2{border:1px solid rgba(232,84,58,.55);background:var(--stampW);color:#F58C74}
+.chip{background:#121817;border:1px solid rgba(240,180,41,.16);border-radius:var(--r);box-shadow:var(--hard2)}
+.chip b{color:var(--ink)} .chip .ci{color:var(--gold)} .chip span{color:var(--ink2)}
+
+/* ---- busca + abas ---- */
+.bar{background:rgba(8,11,10,.86);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);
+     border-bottom:1px solid rgba(240,180,41,.16)}
+#q{background:#0E1413;border:1px solid rgba(240,180,41,.22);border-radius:10px;color:var(--ink)}
+#q:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(240,180,41,.14)}
+.tabs{background:rgba(8,11,10,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(240,180,41,.16)}
+.tb{color:var(--ink2);border-bottom:2px solid transparent}
+.tb.on{color:var(--gold);border-bottom-color:var(--gold)}
+
+/* ---- hero ---- */
+.nfx-hero{border:1px solid rgba(240,180,41,.18);border-radius:18px;background:
+  radial-gradient(120% 140% at 12% 0%,rgba(240,180,41,.16),transparent 58%),#121817;
+  box-shadow:var(--hard)}
+.nfx-hero h2{color:var(--ink)}
+.nfx-hero .cta{background:linear-gradient(180deg,#F5C24B,#DE9A10);border:none;border-radius:10px;color:#1A1206;box-shadow:0 8px 24px rgba(240,180,41,.30)}
+
+/* ---- secoes: cabeca de banca ---- */
+section.sec{margin-top:46px;scroll-margin-top:calc(var(--barH) + 10px)}
+.sec h2{background:linear-gradient(180deg,var(--paper) 66%,rgba(8,11,10,0));
+        font-size:31px;letter-spacing:-.012em;color:var(--ink);padding:14px 16px 12px}
+.sec h2::before{width:10px;height:10px;background:var(--catc,var(--gold));
+  box-shadow:0 0 15px var(--catc,var(--gold));transform:rotate(45deg);opacity:1}
+.sec h2::after{border-top:1px solid rgba(240,180,41,.20)}
+.sec h2 .cnt{background:transparent;border:1px solid rgba(240,180,41,.34);color:var(--gold);border-radius:99px}
+.lnum{color:var(--ink3)}
+
+/* ============ DIAGRAMACAO: a vitrine deixa de ser 1 coluna ============ */
+.grid{grid-template-columns:1fr;gap:16px;padding:12px 14px 22px;max-width:1280px;margin-inline:auto}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(min-width:940px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media(min-width:1280px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+
+/* ---- card = etiqueta de banca, nao ficha de imprensa ---- */
+.card{background:linear-gradient(180deg,#151C1A,#0F1514);border:1px solid rgba(240,180,41,.15);
+  border-radius:var(--r);box-shadow:0 10px 30px rgba(0,0,0,.44)}
+.card::before{height:2px;background:linear-gradient(90deg,var(--catc,var(--gold)),rgba(240,180,41,0) 82%)}
+.card:hover{transform:translateY(-3px);box-shadow:0 20px 52px rgba(0,0,0,.62),0 0 0 1px rgba(240,180,41,.34)}
+.card .body{padding:15px 15px 17px}
+.card h3{color:var(--ink);font-size:26px;letter-spacing:-.01em}
+.desc{color:var(--ink2)}
+.pb{background:var(--stamp);border:none;border-radius:7px;color:#FFF2EE;box-shadow:0 4px 14px rgba(232,84,58,.36)}
+.flame{background:rgba(8,11,10,.8);border:1px solid rgba(232,84,58,.45);border-radius:8px;backdrop-filter:blur(6px)}
+.sku,.mct{background:rgba(8,11,10,.78);border:1px solid rgba(240,180,41,.30);color:var(--gold);
+  border-radius:7px;backdrop-filter:blur(6px)}
+.gcnt{background:rgba(8,11,10,.8);border:1px solid rgba(242,238,227,.2);color:var(--ink);border-radius:7px}
+.dlb{background:linear-gradient(180deg,#F5C24B,#DE9A10);border:none;border-radius:7px;color:#1A1206}
+.pby{background:rgba(240,180,41,.94);border:none;color:#1A1206;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.mf{background:#0E1413;color:var(--ink3)}
+
+/* ---- midia: cor de volta, sem cinza ---- */
+.media{background:#050807;border-bottom:1px solid rgba(240,180,41,.14)}
+.media img,.card.esg .media video{filter:none}
+.media::after{background:linear-gradient(180deg,rgba(5,8,7,.38),transparent 24%,transparent 70%,rgba(5,8,7,.55))}
+.mm2{border-bottom:1px solid rgba(240,180,41,.14)}
+
+/* ---- tiers: o preco vira oheroi da linha ---- */
+.tiers{border-top:1px solid rgba(240,180,41,.12)}
+.tier{padding:13px 14px;min-height:60px;border-top:1px solid rgba(240,180,41,.09);background:transparent}
+.tier:first-child{border-top:none}
+.tier:nth-child(even){background:transparent}
+.tier:hover{background:rgba(240,180,41,.05)}
+.tier .tl{font:600 13px var(--f-ui);color:var(--ink)}
+.tier .tp{font:700 20px var(--f-mono);color:var(--gold);letter-spacing:-.022em}
+.tier .tu{font:700 8.5px var(--f-mono);color:var(--ink3)}
+.tier .pg{color:var(--ink3)}
+.tier.sel{background:linear-gradient(90deg,rgba(240,180,41,.15),rgba(240,180,41,.02));
+  box-shadow:inset 3px 0 0 var(--gold)}
+.tier.sel .tl{color:#FFF6E2}
+.tier.sel .tp{color:var(--gold);text-shadow:0 0 20px rgba(240,180,41,.38)}
+
+/* ---- quantidade ---- */
+.qty{border:1px solid rgba(240,180,41,.22);border-radius:10px;overflow:hidden}
+.qty button{background:#0E1413;border:none;color:var(--gold)}
+.qty input{background:transparent;border:none;color:var(--ink)}
+.qlab{color:var(--ink3)}
+
+/* ---- acoes: pedir pesa mais que carrinho ---- */
+.ctb{border:1px dashed rgba(240,180,41,.30);color:var(--ink2);border-radius:9px}
 .ctb:hover,.ctb:active{border-color:var(--gold);color:var(--gold);background:var(--goldW)}
-.tabs{background:rgba(16,13,7,.82);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px)}
+.acts{grid-template-columns:1.32fr 1fr;gap:10px;margin-top:14px}
+.bp{background:linear-gradient(180deg,#F5C24B,#DE9A10);border:none;border-radius:10px;color:#1A1206;
+  font-weight:800;letter-spacing:.13em;box-shadow:0 7px 22px rgba(240,180,41,.28)}
+.bp:active{box-shadow:0 3px 10px rgba(240,180,41,.34)}
+.ba{background:rgba(240,180,41,.05);border:1px solid rgba(240,180,41,.28);border-radius:10px;color:var(--ink)}
+.ba:active{background:rgba(240,180,41,.13)}
 
-/* midia: menos cinza, gradiente mais fundo */
-.media img,.card.esg .media video{filter:grayscale(.78) contrast(1.03)}
-.media::after{background:linear-gradient(180deg,rgba(10,8,5,.44),transparent 22%,transparent 70%,rgba(10,8,5,.58))}
-.card{box-shadow:var(--hard),0 10px 30px rgba(0,0,0,.34)}
-.card:hover{box-shadow:var(--hard),0 20px 48px rgba(0,0,0,.62)}
+/* ---- tabelas / recibo ---- */
+.tblbox{background:#121817;border:1px solid rgba(240,180,41,.16);border-radius:var(--r);box-shadow:var(--hard)}
+.tblhead{background:#0C1110;border-bottom:1px solid rgba(240,180,41,.16)}
+.tblhead span{color:var(--ink2)}
+.tblbox pre{background:transparent;color:var(--ink)}
+.cpy{background:rgba(240,180,41,.13);border:1px solid rgba(240,180,41,.42);color:var(--gold);border-radius:8px}
 
+/* ---- gaveta, total, overlays ---- */
+#drawer{background:#0C1110;border-top:1px solid rgba(240,180,41,.22);border-radius:20px 20px 0 0;
+  box-shadow:0 -24px 64px rgba(0,0,0,.66)}
+.dhead{border-bottom:1px solid rgba(240,180,41,.14)}
+.dl{border-bottom:1px dashed rgba(240,180,41,.14)}
+#dtot{background:linear-gradient(90deg,#F0B429,#DE9A10);color:#1A1206;border-radius:10px}
+#dform input,#dform textarea{background:#121817;border:1px solid rgba(240,180,41,.20);border-radius:9px;color:var(--ink)}
+.dw{background:linear-gradient(180deg,#F5C24B,#DE9A10);border:none;border-radius:10px;color:#1A1206}
+.dt2{border:1px solid rgba(240,180,41,.28);border-radius:10px;color:var(--ink);background:transparent}
+#scrim{background:rgba(3,5,4,.66);backdrop-filter:blur(3px)}
+#toast{background:#121817;border:1px solid rgba(240,180,41,.3);color:var(--ink);border-radius:10px}
+#lb,.lbbar{background:rgba(3,5,4,.94)}
+#nfxbar{background:rgba(12,17,16,.94);border-top:1px solid rgba(240,180,41,.22);backdrop-filter:blur(12px)}
+#nfxbar .go{background:linear-gradient(180deg,#F5C24B,#DE9A10);border:none;color:#1A1206;border-radius:9px}
+#nfxnav{background:rgba(8,11,10,.92);border-top:1px solid rgba(240,180,41,.18);backdrop-filter:blur(14px)}
+#nfxnav button.nfon{color:var(--gold)}
+.scrl button{background:#121817;border:1px solid rgba(240,180,41,.24);color:var(--gold);border-radius:10px}
+footer{border-top:1px solid rgba(240,180,41,.16);color:var(--ink3)}
+footer b{color:var(--gold)}
+.term{border:1px solid rgba(240,180,41,.16);border-radius:var(--r);background:#0C1110}
+.termbar{border-bottom:1px solid rgba(240,180,41,.14)}
+.terms b{color:var(--gold)}
+#nores p{color:var(--ink2)}
+
+/* ---- movimento ---- */
 @media (prefers-reduced-motion:no-preference){
-  .card .media img,.card .media video{transition:transform .9s cubic-bezier(.2,.7,.3,1),filter var(--t2) ease}
-  .card:hover .media img,.card:hover .media video,.card:focus-within .media img{transform:scale(1.09)}
-  .card::after{content:'';position:absolute;inset:0;z-index:7;pointer-events:none;opacity:0;
-    background:linear-gradient(105deg,transparent 34%,rgba(255,255,255,.13) 47%,rgba(217,166,60,.20) 52%,transparent 66%);
-    transform:translateX(-62%)}
-  .card:hover::after{animation:nf-sweep .95s ease}
-  @keyframes nf-sweep{0%{opacity:0;transform:translateX(-62%)}22%{opacity:1}100%{opacity:0;transform:translateX(62%)}}
-  .bp{animation:nf-cta 3.4s ease-in-out infinite}
-  @keyframes nf-cta{0%,100%{box-shadow:var(--hard2)}50%{box-shadow:var(--hard2),0 0 20px rgba(79,191,133,.45)}}
-  .card{transition:transform var(--t2) ease,box-shadow var(--t2) ease,opacity .5s ease}
-  .rv-in{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
+  .card{transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s ease,opacity .5s ease}
+  .card .media img,.card .media video{transition:transform .85s cubic-bezier(.2,.7,.3,1),filter .3s ease}
+  .card:hover .media img,.card:hover .media video,.card:focus-within .media img{transform:scale(1.07)}
+  .bp{animation:nf-cta2 3.6s ease-in-out infinite}
+  @keyframes nf-cta2{0%,100%{box-shadow:0 7px 22px rgba(240,180,41,.26)}50%{box-shadow:0 7px 30px rgba(240,180,41,.52)}}
+  .tier{transition:background .18s ease}
+  .rv-in{transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 }
 </style>
-<script id="nf-cine-js">
+<script id="nf-v2-js">
 (function(){
   if(document.getElementById('nfbg'))return;
   var d=document.createElement('div');d.id='nfbg';d.setAttribute('aria-hidden','true');
