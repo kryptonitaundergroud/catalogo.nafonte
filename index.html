@@ -7,7 +7,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="theme-color" content="#F2EDDF">
-<meta name="nf-ver" content="noite3">
+<meta name="nf-ver" content="noite4">
 <title>NA FONTE — catálogo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
@@ -71,9 +71,9 @@ a{color:inherit;text-decoration:none}
 .amb .moon .c2{width:6px;height:6px;left:44px;top:16px}
 .amb .moon .c3{width:7px;height:7px;left:40px;top:52px}
 .amb .fog{position:absolute;width:64vw;height:64vw;border-radius:50%;filter:blur(52px);opacity:.85}
-.amb .f1{top:-24%;left:-18%;background:radial-gradient(circle,rgba(14,107,61,.09),transparent 62%);animation:fogdrift1 58s ease-in-out infinite alternate}
-.amb .f2{bottom:-28%;right:-22%;background:radial-gradient(circle,rgba(168,123,34,.08),transparent 60%);animation:fogdrift2 72s ease-in-out infinite alternate}
-.amb .bat{position:absolute;color:rgba(28,23,16,.16);font-size:8px;animation:batfly 44s linear infinite}
+.amb .f1{top:-24%;left:-18%;background:radial-gradient(circle,rgba(61,214,140,.13),transparent 62%);animation:fogdrift1 58s ease-in-out infinite alternate}
+.amb .f2{bottom:-28%;right:-22%;background:radial-gradient(circle,rgba(240,180,41,.11),transparent 60%);animation:fogdrift2 72s ease-in-out infinite alternate}
+.amb .bat{color:rgba(240,180,41,.34);font-size:11px;text-shadow:0 0 9px rgba(240,180,41,.22)}
 .amb .b1{top:22%;left:-4%}
 .amb .b2{top:48%;left:-8%;animation-delay:-18s}
 .amb .b3{top:12%;left:-6%;animation-delay:-33s}
@@ -96,7 +96,7 @@ a{color:inherit;text-decoration:none}
 #gate.on{opacity:0;visibility:hidden;pointer-events:none}
 #gate .cam{position:relative;inset:auto;display:grid;justify-items:center;text-align:center;padding:38px 28px;z-index:2;max-width:520px}
 #gate .cam>[aria-hidden]{display:none}
-#gate .nfx-gateico,#gate img{width:84px;height:84px;object-fit:contain;filter:grayscale(1) contrast(1.15);mix-blend-mode:multiply;margin-bottom:14px}
+#gate .nfx-gateico,#gate img{width:96px;height:96px;object-fit:contain;filter:none;mix-blend-mode:screen;margin-bottom:16px}
 #gate h1{font-family:var(--f-disp);font-weight:400;font-size:clamp(56px,19vw,104px);line-height:.84;letter-spacing:-.02em;color:var(--ink)}
 #gate h1 em{font-style:italic;color:var(--green)}
 #gate p{margin-top:12px;font:500 9.5px var(--f-mono);letter-spacing:.28em;text-transform:uppercase;color:var(--ink2)}
@@ -465,8 +465,7 @@ footer b{color:var(--greenL);font-weight:700;letter-spacing:.16em}
 <script>(function(){window.$=window.$||function(s,e){return (e||document).querySelector(s)};window.$$=window.$$||function(s,e){return Array.prototype.slice.call((e||document).querySelectorAll(s))}})();</script>
 
 <script>window.addEventListener("error",function(e){if(e.target&&e.target!==window)return;var m=(e&&e.message)||"erro desconhecido";if(String(m).toLowerCase().indexOf("script error")>-1)return;var t=document.getElementById("nferr");if(!t){t=document.createElement("div");t.id="nferr";t.style.cssText="position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:400;background:#1b211d;color:#FFEFD9;border:1px solid #2f9d6e;padding:9px 16px;border-radius:2px;font:600 12.5px/1.2 'JetBrains Mono',monospace;max-width:88vw;text-align:center;box-shadow:0 0 22px rgba(31,111,79,.4)";document.body.appendChild(t)}t.textContent="\u26a0 "+m;if(t._tm)clearTimeout(t._tm);t._tm=setTimeout(function(){try{t.remove()}catch(x){}},7000)})</script>
-<div id="gate"><div class="cam"><div id="stars" aria-hidden="true"></div><div class="refl" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div><div class="flare" aria-hidden="true"></div><div id="stars" aria-hidden="true"></div><div class="refl" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div><span class="gstar" aria-hidden="true"></span>
-<img src="logo.png" alt="" width="84" height="84" class="nfx-gateico"><h1>NA <em>FONTE</em></h1><p>mercado fechado :: tabela da rua</p><button type="button" id="go">[ TOCAR PRA ENTRAR ]</button><small id="skip">(tocar em qualquer lugar)</small></div></div><script>/* gate-safety */(function(){var g=document.getElementById('gate');if(!g)return;function o(){g.classList.add('on');try{sessionStorage.setItem('nf_gate','1')}catch(e){}}try{if(sessionStorage.getItem('nf_gate')){o();return}}catch(e){}g.addEventListener('click',o);g.addEventListener('touchend',o);})();</script>
+<div id="gate"><div class="cam"><img src="logo.png" alt="" width="96" height="96" class="nfx-gateico"><h1>NA <em>FONTE</em></h1><p>mercado fechado :: tabela da rua</p><button type="button" id="go">[ TOCAR PRA ENTRAR ]</button><small id="skip">(tocar em qualquer lugar)</small></div></div><script>/* gate-safety */(function(){var g=document.getElementById('gate');if(!g)return;function o(){g.classList.add('on');try{sessionStorage.setItem('nf_gate','1')}catch(e){}}try{if(sessionStorage.getItem('nf_gate')){o();return}}catch(e){}g.addEventListener('click',o);g.addEventListener('touchend',o);})();</script>
 
 <div class="amb" aria-hidden="true"><div class="moon" id="moon"><i class="c1"></i><i class="c2"></i><i class="c3"></i></div><div class="stars"></div><div class="fog f1"></div><div class="fog f2"></div><span class="bat b1">▲</span><span class="bat b2">▲</span><span class="bat b3">▲</span></div>
 <div class="tickerwrap"><div class="ticker"><span>NA FONTE ✦ QUALIDADE E SATISFAÇÃO GARANTIDA ✦ TODA A TABELA SAI JUNTA ✦ PIX · DEPÓSITO · ESPÉCIE ✦ RETIRADA EM SÃO PAULO ✦&nbsp;</span><span>NA FONTE ✦ QUALIDADE E SATISFAÇÃO GARANTIDA ✦ TODA A TABELA SAI JUNTA ✦ PIX · DEPÓSITO · ESPÉCIE ✦ RETIRADA EM SÃO PAULO ✦&nbsp;</span></div></div>
@@ -2361,6 +2360,13 @@ footer b{color:var(--gold)}
   .tier{transition:background .18s ease}
   .rv-in{transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
 }
+/* --- noite4: luz no portao, ceu, bicho --- */
+@keyframes nftw{0%,100%{opacity:.12;transform:scale(.75)}50%{opacity:.95;transform:scale(1.2)}}
+#gate>#stars{position:absolute;inset:0;z-index:1;pointer-events:none}
+#gate>#stars span{position:absolute;display:block;border-radius:50%;background:#f2eee3;box-shadow:0 0 6px rgba(242,238,227,.55);animation:nftw 3.6s ease-in-out infinite}
+#stars span,.refl,.gstar{display:block}
+.refl,.gstar{display:none}
+.amb .stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 7.51% 51.50%,rgba(242,238,227,0.11),transparent 100%),radial-gradient(1px 1px at 87.67% 60.88%,rgba(242,238,227,0.28),transparent 100%),radial-gradient(2px 2px at 49.41% 81.78%,rgba(242,238,227,0.12),transparent 100%),radial-gradient(1px 1px at 55.32% 76.42%,rgba(242,238,227,0.19),transparent 100%),radial-gradient(2px 2px at 59.50% 23.63%,rgba(242,238,227,0.17),transparent 100%),radial-gradient(1px 1px at 53.64% 78.09%,rgba(242,238,227,0.16),transparent 100%),radial-gradient(1px 1px at 94.01% 26.91%,rgba(242,238,227,0.16),transparent 100%),radial-gradient(1px 1px at 27.17% 70.58%,rgba(242,238,227,0.10),transparent 100%),radial-gradient(1px 1px at 48.74% 11.76%,rgba(242,238,227,0.17),transparent 100%),radial-gradient(1px 1px at 77.40% 29.74%,rgba(242,238,227,0.30),transparent 100%),radial-gradient(1px 1px at 16.29% 9.59%,rgba(242,238,227,0.19),transparent 100%),radial-gradient(1px 1px at 10.54% 65.67%,rgba(242,238,227,0.22),transparent 100%),radial-gradient(1px 1px at 82.08% 54.65%,rgba(242,238,227,0.17),transparent 100%),radial-gradient(1px 1px at 45.82% 14.91%,rgba(242,238,227,0.29),transparent 100%),radial-gradient(2px 2px at 33.11% 56.92%,rgba(242,238,227,0.22),transparent 100%),radial-gradient(1px 1px at 38.57% 30.43%,rgba(242,238,227,0.26),transparent 100%),radial-gradient(1px 1px at 24.74% 76.46%,rgba(242,238,227,0.24),transparent 100%),radial-gradient(1px 1px at 29.14% 21.03%,rgba(242,238,227,0.23),transparent 100%),radial-gradient(2px 2px at 52.04% 64.97%,rgba(242,238,227,0.21),transparent 100%),radial-gradient(1px 1px at 54.13% 61.23%,rgba(242,238,227,0.11),transparent 100%),radial-gradient(1px 1px at 75.38% 76.43%,rgba(242,238,227,0.13),transparent 100%),radial-gradient(1px 1px at 38.39% 83.89%,rgba(242,238,227,0.11),transparent 100%),radial-gradient(1px 1px at 56.92% 52.56%,rgba(242,238,227,0.24),transparent 100%),radial-gradient(1px 1px at 93.23% 50.78%,rgba(242,238,227,0.22),transparent 100%),radial-gradient(1px 1px at 9.80% 64.77%,rgba(242,238,227,0.14),transparent 100%),radial-gradient(1px 1px at 42.72% 44.82%,rgba(242,238,227,0.27),transparent 100%)}
 </style>
 <script id="nf-v2-js">
 (function(){
